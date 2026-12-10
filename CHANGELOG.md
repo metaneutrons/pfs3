@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.7](https://github.com/metaneutrons/pfs3/compare/v0.1.6...v0.1.7) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update the lockfile to clear the yanked pin-project-lite ([#43](https://github.com/metaneutrons/pfs3/issues/43)) ([0433cc0](https://github.com/metaneutrons/pfs3/commit/0433cc0916d635ab9e8020c99af49624e3817e5b))
+
 ## [0.1.6](https://github.com/metaneutrons/pfs3/compare/v0.1.5...v0.1.6) (2026-09-07)
 
 
