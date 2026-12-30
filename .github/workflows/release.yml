@@ -305,7 +305,7 @@ jobs:
               rustup show
               cargo build --locked --release -p pfs3 -p pfs3-fuse'
       - run: sudo chown -R "$USER" target
-      - uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960 # v2.90.13
+      - uses: taiki-e/install-action@fa9a24974447b01f323a039fb99616ba813a2037 # v2.91.10
         with:
           tool: cargo-deb
       - name: Package
@@ -656,7 +656,7 @@ jobs:
     steps:
       # The release hub publishes Homebrew, the AUR and APT. All this repository
       # needs is the App that may start the hub's workflows.
-      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+      - uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         id: hub
         with:
           client-id: ${{ vars.ARCHIVE_DISPATCH_CLIENT_ID }}
